@@ -8,7 +8,7 @@ def main():
 
     while numbers != inputs:
         inputs = numbers.copy()
-        for i in input:
+        for i in inputs:
             for c in commands:
                 first = parse(i, c)
                 if len(str(first)) <= 4:
