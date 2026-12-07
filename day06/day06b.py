@@ -1,6 +1,3 @@
-from operator import indexOf
-
-
 def main():
 
     tiles = {}
